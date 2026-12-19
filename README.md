@@ -1,8 +1,4 @@
-# VERTEX FORCE
+# FULLY FIXED  
 
-```json
-POWERED BY : Rishant (t.me/peakcalumny)
-# CHANNEL : t.me/RishantAPIs
-
-
+https://t.me/freefire_ob56
 
